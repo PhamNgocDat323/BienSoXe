@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <EditText
+        android:id="@+id/edtSearch"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:autofillHints="none"
+        android:background="@drawable/bg_search"
+        android:drawableStart="@android:drawable/ic_menu_search"
+        android:drawablePadding="8dp"
+        android:hint="Tìm biển số..."
+        android:inputType="textCapCharacters"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:textColor="#0B1426"
+        android:textColorHint="#64748B"
+        android:textSize="16sp" />
+
+    <ListView
+        android:id="@+id/lvPlates"
+        android:layout_width="match_parent"
+        android:layout_height="340dp"
+        android:layout_marginTop="8dp" />
+</LinearLayout>
